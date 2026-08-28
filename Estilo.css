@@ -1,0 +1,35 @@
+/* estilos generales */
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: lightgray;
+}
+
+/* Titulo principal */
+h1{
+    color: rgb(5, 162, 253);
+    font-size: 2em;
+}
+    /* Parrafo de la presentación*/
+
+p{
+    font-size: 18 px;
+}
+ 
+/* Aplicación de estilos a imagen */
+img{ 
+    width: 250px;
+    border-radius: 20px;
+}
+
+/* Aplicamos estilos a los elementos que tengan la clase tarjeta */
+.tarjeta{
+    background-color: rgb(78, 111, 182);
+    /*Creamos un espacio dentro de la tarjeta */
+    padding: 20px;
+
+    /* Creamos un espacio al rededor de la tarjeta */
+margin: 40px;
+width: 200px;
+border-radius: 40px;
+}
